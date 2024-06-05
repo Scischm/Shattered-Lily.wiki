@@ -1,1 +1,1 @@
-a
+Watchers are the beings that bring in the new era. They are destined to hand over the means for change rather than create it themselves.
