@@ -1,2 +1,2 @@
-#City NPCs
-*Taxidermy Collector
+# City NPCs
+* Taxidermy Collector
